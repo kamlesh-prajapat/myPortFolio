@@ -1,0 +1,8 @@
+/* 
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.js
+  Content-Type: text/javascript
+
+/*.css
+  Content-Type: text/css
