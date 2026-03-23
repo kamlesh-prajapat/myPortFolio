@@ -1,4 +1,6 @@
 import chatapp from  "../images/chatapp.png";
+import studentmanage from "../images/studentmanage.png";
+import event from "../images/event.png";
 
 const Projects = () => {
   const projects = [
@@ -17,18 +19,18 @@ const Projects = () => {
       src: {},  
     },
     {
-      title: "College Event Management System",
-      description: "Spring Boot-based REST API backend for managing college events.",
+      title: "Event Management System",
+      description: "Spring Boot-based REST API backend for managing events.",
       tech: ["Java", "Spring Boot", "MySQL"],
       link: "#",
-      src: {},  
+      src: event,  
     },
     {
       title: "Student Management System",
       description: "Spring Boot-based REST API backend for student management.",
       tech: ["Java", "Spring Boot", "MySQL"],
       link: "https://github.com/kamlesh-prajapat/student-management",
-      src: {},  
+      src: studentmanage,  
     },
   ];
 
